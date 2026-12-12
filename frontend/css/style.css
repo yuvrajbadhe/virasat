@@ -1,0 +1,256 @@
+
+/* =========================================
+   VIRASAT - DESTINATION DISCOVERY STYLING
+   ========================================= */
+
+
+/* Hero section improvements */
+
+.hero-label,
+.section-label {
+    color: #d9ae63;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+
+/* Destination discovery section */
+
+.destinations-section {
+    padding: 80px 8%;
+    background: #faf7f0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #75675d;
+    line-height: 1.7;
+}
+
+
+/* Search box */
+
+.destination-search {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.destination-search input {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #d8cbbb;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+.destination-search input:focus {
+    border-color: #a77b38;
+    box-shadow: 0 0 0 3px rgba(167, 123, 56, 0.12);
+}
+
+
+/* Category filters */
+
+.category-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.category-filters button {
+    padding: 10px 22px;
+    border: 1px solid #cbbba5;
+    border-radius: 25px;
+    background: transparent;
+    color: #34251d;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.category-filters button.active,
+.category-filters button:hover {
+    background: #34251d;
+    color: white;
+}
+
+
+/* Destination grid */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* Destination cards */
+
+.destination-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(52, 37, 29, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(52, 37, 29, 0.14);
+}
+
+
+/* Temporary destination visual backgrounds */
+
+.destination-image {
+    height: 190px;
+    position: relative;
+}
+
+.theme-mumbai {
+    background: linear-gradient(135deg, #b58a60, #554033);
+}
+
+.theme-ajanta {
+    background: linear-gradient(135deg, #c58a50, #69442e);
+}
+
+.theme-pune {
+    background: linear-gradient(135deg, #a65e36, #483025);
+}
+
+.theme-nature {
+    background: linear-gradient(135deg, #8ca17a, #365344);
+}
+
+.theme-ellora {
+    background: linear-gradient(135deg, #b58d69, #5a4738);
+}
+
+.theme-raigad {
+    background: linear-gradient(135deg, #7c8c65, #3d4934);
+}
+
+
+/* Destination category label */
+
+.destination-category {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    background: #d9ae63;
+    color: #34251d;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* Destination information */
+
+.destination-info {
+    padding: 22px;
+}
+
+.destination-info h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.destination-info p {
+    color: #75675d;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.destination-info .destination-description {
+    margin: 14px 0;
+}
+
+
+/* Explore destination button */
+
+.destination-button {
+    border: none;
+    background: #34251d;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.destination-button:hover {
+    background: #775333;
+}
+
+
+/* No search results message */
+
+.no-results {
+    text-align: center;
+    padding: 30px;
+    color: #75675d;
+    grid-column: 1 / -1;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+
+/* Tablets and smaller laptops */
+
+@media (max-width: 900px) {
+    .destination-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* Mobile phones */
+
+@media (max-width: 600px) {
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destinations-section {
+        padding: 55px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .destination-search input {
+        font-size: 14px;
+        padding: 14px 16px;
+    }
+
+    .category-filters {
+        gap: 8px;
+    }
+
+    .category-filters button {
+        padding: 9px 16px;
+    }
+}
